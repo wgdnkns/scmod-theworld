@@ -1,0 +1,10 @@
+C:\Users\15738\Desktop\生存战争mod\TheWorldMod\obj\Release\TheWorldMod.csproj.AssemblyReference.cache
+C:\Users\15738\Desktop\生存战争mod\TheWorldMod\obj\Release\TheWorldMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\15738\Desktop\生存战争mod\TheWorldMod\obj\Release\TheWorldMod.csproj.CoreCompileInputs.cache
+C:\Users\15738\Desktop\生存战争mod\TheWorldMod\bin\Release\TheWorldMod.deps.json
+C:\Users\15738\Desktop\生存战争mod\TheWorldMod\bin\Release\TheWorldMod.dll
+C:\Users\15738\Desktop\生存战争mod\TheWorldMod\bin\Release\TheWorldMod.pdb
+C:\Users\15738\Desktop\生存战争mod\TheWorldMod\obj\Release\TheWorldMod.dll
+C:\Users\15738\Desktop\生存战争mod\TheWorldMod\obj\Release\refint\TheWorldMod.dll
+C:\Users\15738\Desktop\生存战争mod\TheWorldMod\obj\Release\TheWorldMod.pdb
+C:\Users\15738\Desktop\生存战争mod\TheWorldMod\obj\Release\ref\TheWorldMod.dll

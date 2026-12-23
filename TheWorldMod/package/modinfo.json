@@ -1,0 +1,10 @@
+{
+  "Name": "替身：世界",
+  "Version": "1.0.0",
+  "ApiVersion": "1.9.6.0",
+  "ScVersion": "2.4.0.0",
+  "Description": "移植自 JCraft 的替身「世界」：Z 召唤/收回，X 连打（Muda Muda），B 回旋踢，M 蓄力冲拳，U 贯穿，N 时间停止。模型、动作、音效全部照搬。",
+  "Author": "TraeCode",
+  "PackageName": "TheWorldMod",
+  "LoadOrder": 0
+}
